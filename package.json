@@ -1,0 +1,14 @@
+{
+  "name": "sat-proxy",
+  "version": "1.0.0",
+  "description": "CORS Proxy for CelesTrak Satellite Data",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "cors": "^2.8.5"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
